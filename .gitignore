@@ -4,3 +4,8 @@
 ## python
 .venv
 __pycache__
+
+## course datasets and generated tables
+/data/raw/
+/data/processed/
+/data/figures/
